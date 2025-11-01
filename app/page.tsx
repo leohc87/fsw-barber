@@ -1,5 +1,8 @@
-const About = () => {
-  return <h1>About Page</h1>;
-};
+"use client"
 
-export default About;
+import { Button } from "./_components/ui/button"
+
+const Home = () => {
+  return <Button>teste</Button>
+}
+export default Home
